@@ -33,62 +33,34 @@ If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Lar
 
 We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
 
-### Premium Partners
-
-- **[Vehikl](https://vehikl.com/)**
-- **[Tighten Co.](https://tighten.co)**
-- **[WebReinvent](https://webreinvent.com/)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel/)**
-- **[Cyber-Duck](https://cyber-duck.co.uk)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Jump24](https://jump24.co.uk)**
-- **[Redberry](https://redberry.international/laravel/)**
-- **[Active Logic](https://activelogic.com)**
-- **[byte5](https://byte5.de)**
-- **[OP.GG](https://op.gg)**
 
 
-
-## License
-
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
-
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/136d63d8-b695-4148-922e-807452b37fcc" />
-
-Tugas Praktikum 2
-Tampilan/about
-<img width="1920" height="1080" alt="Screenshot 2026-02-28 095718" src="https://github.com/user-attachments/assets/75d08ddf-d7d6-407d-91ab-9a08f736a643" />
+ucp1_20230140039.
 
 Login
-<img width="1920" height="1080" alt="Screenshot 2026-02-28 095740" src="https://github.com/user-attachments/assets/23c960f6-e077-4a46-9f33-18a86096dab6" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/1ea0c91a-fef5-436e-b7e9-01af9efbf744" />
+
 
 
 Register
-<img width="1920" height="1080" alt="Screenshot 2026-02-28 095759" src="https://github.com/user-attachments/assets/d6c67334-b285-4654-87af-50336934cefc" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/66c19eac-feb4-48f3-abd3-d8b5528d1389" />
 
-Pertemuan-3.md
+1. CRUD Tabel Category yang akan menampilkan nama category dan total 
+product yang memiliki category tersebut
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/543f28e6-2b5f-4f65-ae2a-084c092645e9" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ddba7ca0-e16b-4a92-9eb0-5e036874c73f" />
 
-1.Model (Folder app/Models/
-app/Models/Product.php<img width="1920" height="1080" alt="Screenshot 2026-03-11 003926" src="https://github.com/user-attachments/assets/06f1e469-4e72-4ba7-adef-b90b449da878" />
 
-app/Models/Kategori.php<img width="1920" height="1080" alt="Screenshot 2026-03-11 003938" src="https://github.com/user-attachments/assets/950cac95-5fdd-43cc-94e2-ca2307f170d9" />
+2. Pada form Add Product ubah dengan relasi ke Category
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/93627e93-38ca-4aaa-bda7-c7b1878f7412" />
 
-2. Migration (Folder database/migrations/)
-Screenshot 1: File ...create_products_table.php<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a8240f67-41bc-4419-b1c6-00ee912e4afd" />
-
-Screenshot 2: File ...create_kategoris_table.php<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/693bb902-797e-4927-b219-0178bc6c87a8" />
 
 3. Database (phpMyAdmin)
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/82c1b12c-a96d-46d4-9879-e1c4bdb13eef" />
+   <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ca473fe3-55da-479c-927d-461ade3e0eb2" />
 
-4️ Screenshot Struktur Tabel
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/d3752f23-59b4-4235-b734-f22d6e73a6d1" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/5c1f7728-2c0f-4b49-b625-8771b38520d9" />
 
-SS ERD
-<img width="1031" height="461" alt="image" src="https://github.com/user-attachments/assets/6cc98b74-3b04-4ec4-88b7-4fca5d10ee86" />
+
+
 
 
 
